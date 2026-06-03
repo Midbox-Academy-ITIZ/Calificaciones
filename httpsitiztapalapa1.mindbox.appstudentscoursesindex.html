@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="robots" content="noindex">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="MindBox">
+    <meta name="apple-mobile-web-app-status-bar-style" content="white-translucent">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://assets.mindbox.app/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://assets.mindbox.app/favicon-16x16.png">
+    <link rel="manifest" href="https://assets.mindbox.app/manifest.json">
+    <meta name="google" content="notranslate">
+    <meta name="csrf-token" content="hBZ0o3qugZ54gfZte71ukeT6iGEQl6LNS6UY9D4g">
+    <title>MindBox</title>
+    <link rel='shortcut icon' type='image/x-icon' href='https://assets.mindbox.app/favicon.ico'>
+    <link rel="stylesheet" href="https://assets.mindbox.app/css/app.css?id=df0c3cbaa9d34a207481a2f21fbd4e23">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MCY40Z5PNM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MCY40Z5PNM');
+</script>
+      </head>
+  <body>
+    <div class="dashboard-page bg-mb-background" id="main-container">
+      <nav class="navbar navbar-expand-lg navbar-light navbar-fixed-top" id="main-navbar">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand md:hidden" href="#">
+        <img src="https://assets.mindbox.app/img/assets/mindbox_alt.svg" alt="MindBox" class="img-logo">
+      </a>
+      <button type="button" id="menu-collapse" class="collapse-btn md:hidden"><i class="fa fa-bars"></i></button>
+    </div>
+    <div class="hidden md:flex nav-content" id="collapse-menu-1">
+      <div class="school">
+        <img src="https://storage.mindbox.app/data/mbid_44/school/3h1GoDG7bdey8f0hFZD0zw6Ooorhxsoaj4VjUZgf.png" alt="Instituto Tecnológico de Iztapalapa" class="logo-school">
+        <span class="title">Instituto Tecnológico de Iztapalapa</span>
+      </div>
+      <ul class="nav navbar-nav">
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle navbar-text" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                        <div>
+              <check-img image="https://storage.mindbox.app/data/mbid_44/avatars/231080383.jpg" default="https://assets.mindbox.app/img/assets/user.svg" class="img-navbar"/>
+            </div>
+                        <span>Joshua Antonio Rebolledo Alba</span>
+          </a>
+                    <ul class="dropdown-menu">
+            <li><a href="https://itiztapalapa1.mindbox.app/logout">Cerrar sesión</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+      <aside class="sidebar in" id="main-sidebar" role="navigation">
+  <div class="sidebar-outer">
+    <div class="sidebar-logo">
+      <img src="https://assets.mindbox.app/img/assets/mindbox.svg" alt="MindBox" class="img-logo">
+    </div>
+        <div class="side-menu">
+      <menu-search-bar :items="[{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students&quot;,&quot;title&quot;:&quot;Inicio&quot;,&quot;icon&quot;:&quot;home&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/courses\/index&quot;,&quot;title&quot;:&quot;En curso&quot;,&quot;icon&quot;:&quot;courses&quot;},{&quot;name&quot;:&quot;Mis datos&quot;,&quot;icon&quot;:&quot;personal&quot;,&quot;dropdown&quot;:[{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/data\/general&quot;,&quot;title&quot;:&quot;Datos generales&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/data\/socioeconomic&quot;,&quot;title&quot;:&quot;Datos socioecon\u00f3micos&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/data\/invoice&quot;,&quot;title&quot;:&quot;Datos de facturaci\u00f3n&quot;}]},{&quot;name&quot;:&quot;Hist\u00f3rico&quot;,&quot;icon&quot;:&quot;historic&quot;,&quot;dropdown&quot;:[{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/historical\/notes&quot;,&quot;title&quot;:&quot;Boletas&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/historical\/kardex&quot;,&quot;title&quot;:&quot;Kardex&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/historical\/grid&quot;,&quot;title&quot;:&quot;Avance reticular&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/historical\/activities&quot;,&quot;title&quot;:&quot;Actividades complementarias&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/historical\/debts&quot;,&quot;title&quot;:&quot;Adeudos&quot;}]},{&quot;name&quot;:&quot;Inscripciones&quot;,&quot;icon&quot;:&quot;repeat&quot;,&quot;dropdown&quot;:[{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/enrollment\/schedule&quot;,&quot;title&quot;:&quot;Informaci\u00f3n&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/enrollment\/groups&quot;,&quot;title&quot;:&quot;Grupos disponibles&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/enrollment\/summer&quot;,&quot;title&quot;:&quot;Materias de verano&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/enrollment\/selection\/notices&quot;,&quot;title&quot;:&quot;Selecci\u00f3n de materias&quot;}]},{&quot;name&quot;:&quot;Evaluaciones&quot;,&quot;icon&quot;:&quot;applicants&quot;,&quot;dropdown&quot;:[{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/evaluations\/teacher-list&quot;,&quot;title&quot;:&quot;Evaluaciones realizadas&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/evaluations\/teacher&quot;,&quot;title&quot;:&quot;Evaluaci\u00f3n docente&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/evaluations\/quality&quot;,&quot;title&quot;:&quot;Evaluaci\u00f3n de servicios&quot;}]},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/payments\/index&quot;,&quot;title&quot;:&quot;Pagos&quot;,&quot;icon&quot;:&quot;payments&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/documents\/certificates&quot;,&quot;title&quot;:&quot;Constancias&quot;,&quot;icon&quot;:&quot;documents&quot;},{&quot;name&quot;:&quot;Opciones&quot;,&quot;icon&quot;:&quot;options&quot;,&quot;dropdown&quot;:[{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/students\/options\/change-password&quot;,&quot;title&quot;:&quot;Cambiar contrase\u00f1a&quot;},{&quot;link&quot;:&quot;https:\/\/itiztapalapa1.mindbox.app\/logout&quot;,&quot;title&quot;:&quot;Cerrar sesi\u00f3n&quot;}]}]"></menu-search-bar>
+      <div class="elements">
+                        <div class="item">
+          <a href="https://itiztapalapa1.mindbox.app/students" class="item-dropdown flex flex-row items-center ">
+                        <i class="mr-2 cs-icon home"></i>
+                        <span>Inicio</span>
+          </a>
+        </div>
+                                <div class="item">
+          <a href="https://itiztapalapa1.mindbox.app/students/courses/index" class="item-dropdown flex flex-row items-center active">
+                        <i class="mr-2 cs-icon courses"></i>
+                        <span>En curso</span>
+          </a>
+        </div>
+                                <div class="item">
+          <a href="#collapse-2" class="item-dropdown flex flex-row items-center" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-2">
+                        <i class="mr-2 cs-icon personal"></i>
+                        Mis datos</a>
+          <div class="collapse" id="collapse-2">
+                                    <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/data/general" class="item-dropdown ">Datos generales</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/data/socioeconomic" class="item-dropdown ">Datos socioeconómicos</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/data/invoice" class="item-dropdown ">Datos de facturación</a>
+            </div>
+                                  </div>
+        </div>
+                                <div class="item">
+          <a href="#collapse-3" class="item-dropdown flex flex-row items-center" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-3">
+                        <i class="mr-2 cs-icon historic"></i>
+                        Histórico</a>
+          <div class="collapse" id="collapse-3">
+                                    <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/historical/notes" class="item-dropdown ">Boletas</a>
+            </div>
+                                                <div class="item">
+              <a href="httpsitiztapalapa1.mindbox.appstudentshistoricalkardexx.html" class="item-dropdown ">Kardex</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/historical/grid" class="item-dropdown ">Avance reticular</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/historical/activities" class="item-dropdown ">Actividades complementarias</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/historical/debts" class="item-dropdown ">Adeudos</a>
+            </div>
+                                  </div>
+        </div>
+                                <div class="item">
+          <a href="#collapse-4" class="item-dropdown flex flex-row items-center" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-4">
+                        <i class="mr-2 cs-icon repeat"></i>
+                        Inscripciones</a>
+          <div class="collapse" id="collapse-4">
+                                    <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/enrollment/schedule" class="item-dropdown ">Información</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/enrollment/groups" class="item-dropdown ">Grupos disponibles</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/enrollment/summer" class="item-dropdown ">Materias de verano</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/enrollment/selection/notices" class="item-dropdown ">Selección de materias</a>
+            </div>
+                                  </div>
+        </div>
+                                <div class="item">
+          <a href="#collapse-5" class="item-dropdown flex flex-row items-center" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-5">
+                        <i class="mr-2 cs-icon applicants"></i>
+                        Evaluaciones</a>
+          <div class="collapse" id="collapse-5">
+                                    <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/evaluations/teacher-list" class="item-dropdown ">Evaluaciones realizadas</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/evaluations/teacher" class="item-dropdown ">Evaluación docente</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/evaluations/quality" class="item-dropdown ">Evaluación de servicios</a>
+            </div>
+                                  </div>
+        </div>
+                                <div class="item">
+          <a href="https://itiztapalapa1.mindbox.app/students/payments/index" class="item-dropdown flex flex-row items-center ">
+                        <i class="mr-2 cs-icon payments"></i>
+                        <span>Pagos</span>
+          </a>
+        </div>
+                                <div class="item">
+          <a href="https://itiztapalapa1.mindbox.app/students/documents/certificates" class="item-dropdown flex flex-row items-center ">
+                        <i class="mr-2 cs-icon documents"></i>
+                        <span>Constancias</span>
+          </a>
+        </div>
+                                <div class="item">
+          <a href="#collapse-8" class="item-dropdown flex flex-row items-center" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-8">
+                        <i class="mr-2 cs-icon options"></i>
+                        Opciones</a>
+          <div class="collapse" id="collapse-8">
+                                    <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/students/options/change-password" class="item-dropdown ">Cambiar contraseña</a>
+            </div>
+                                                <div class="item">
+              <a href="https://itiztapalapa1.mindbox.app/logout" class="item-dropdown ">Cerrar sesión</a>
+            </div>
+                                  </div>
+        </div>
+                        <div class="item hidden lg:block">
+          <a href="#" class="item-dropdown flex flex-row items-center" id="close-main-sidebar">
+            <i class="mr-2 cs-icon arrowl"></i>
+            <span>Ocultar menú</span>
+          </a>
+        </div>
+      </div>
+    </div>
+      </div>
+  <div class="sidebar-copy">
+    <a href="https://mindbox.app" target="_blank">MindBox®</a><br>Todos los derechos reservados © 2026.
+  </div>
+</aside>
+<a href="#" class="float-button bottom-left in" id="open-main-sidebar">
+  <i class="mr-2 cs-icon arrowr white h-3 w-3"></i>
+  <span>Mostrar menú</span>
+</a>
+      <div class="body-container animated fadeIn">
+        <div class="container-fluid">
+          <div class="row">
+  <div class="col-sm-12">
+    <div class="panel panel-default">
+      <div class="panel-body">
+        <h5>Al parecer no estas cursando materias en este ciclo, regresa más tarde.</h5>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+    </div>
+    <script src="https://assets.mindbox.app/js/manifest.js?id=780bbd867a33647e1e92e0d570813ffc"></script>
+    <script src="https://assets.mindbox.app/js/vendor.js?id=1e0ef2a03aaa5bfaa498a086729a1d7a"></script>
+    <script src="https://assets.mindbox.app/js/app.js?id=f0226e33cfb3c42eb64c964087562116"></script>
+      </body>
+</html>
